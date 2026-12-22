@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>ZENOVA - Portal Presensi</title>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;600;700;800&display=swap" rel="stylesheet">
+  <style>
+    * { box-sizing: border-box; font-family: 'Plus Jakarta Sans', sans-serif; }
+    body {
+      margin: 0;
+      background: #070b19;
+      color: #f8fafc;
+      min-height: 100vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 20px;
+    }
+    .box {
+      width: 100%;
+      max-width: 480px;
+      background: #162038;
+      border: 2px solid #a9852d;
+      border-radius: 22px;
+      padding: 28px 22px;
+      text-align: center;
+      box-shadow: 0 16px 40px rgba(0, 0, 0, 0.45);
+    }
+    .logo {
+      max-height: 78px;
+      width: auto;
+      border-radius: 12px;
+      background: #fff;
+      padding: 4px;
+      margin-bottom: 10px;
+    }
+    h1 { margin: 4px 0; font-size: 22px; font-weight: 800; color: #fbbf24; }
+    p { margin: 6px 0 22px; font-size: 13px; color: #aab6cc; }
+    .menu { display: flex; flex-direction: column; gap: 12px; }
+    .btn {
+      display: block;
+      text-decoration: none;
+      padding: 14px 16px;
+      border-radius: 14px;
+      font-weight: 800;
+      font-size: 14px;
+    }
+    .btn-sekolah { background: #2563eb; color: #ffffff; }
+    .btn-ortu { background: #10b981; color: #052e16; }
+    .note { margin-top: 18px; margin-bottom: 0; font-size: 12px; color: #94a3b8; }
+  </style>
+</head>
+<body>
+  <main class="box">
+    <img class="logo" src="https://drive.google.com/thumbnail?id=1DCds-GNg3riK92o9l2JxYpMv7UOEqMZv&sz=w400" alt="Logo ZENOVA">
+    <h1>ZENOVA ATTENDANCE</h1>
+    <p>Pilih menu sesuai kebutuhan presensi</p>
+    <div class="menu">
+      <a class="btn btn-sekolah" href="./scanner.html">🏫 Absen Masuk Sekolah (Scanner)</a>
+      <a class="btn btn-ortu" href="./scanner-ortu.html">🏠 Lapor Sakit / Izin Orang Tua (Kamera)</a>
+    </div>
+    <p class="note">Halaman orang tua khusus Sakit atau Izin menggunakan kamera.</p>
+  </main>
+</body>
+</html>
+
+<a class="btn" style="background:#f59e0b;color:#0f172a;" href="https://script.google.com/macros/s/AKfycbyxJmG1G_j3Hc_TTVr1sGr3F7_BK2SDpeUxuI92kg2s5b9FyjMhFxNuakOzcVfPfDM6/exec?page=admin">⚙️ Portal Admin (Rekap & Cetak Kartu)</a>
